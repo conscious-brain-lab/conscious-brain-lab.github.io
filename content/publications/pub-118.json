@@ -1,11 +1,11 @@
 {
-  "year_group": "Submitted or on Rxiv",
   "paper_url": "https://doi.org/10.31234/osf.io/4ewmf_v3",
   "id": "pub-118",
-  "citation": "van Gaal, S., Beerendonk, L., Zhang, H., Donner, T. H., & de Gee, J. W. (2026). Noradrenaline-centric bias in the pupil-linked arousal literature.",
-  "bibtex": "@article{van_Gaal_2026,\n  title ={Noradrenaline-centric bias in the pupil-linked arousal literature},\n  url ={http://dx.doi.org/10.31234/osf.io/4ewmf_v3},\n  DOI ={10.31234/osf.io/4ewmf_v3},\n  publisher ={Center for Open Science},\n  author ={van Gaal, Simon and Beerendonk, Lola and Zhang, Haoyue and Donner, Tobias H. and de Gee, Jan Willem},\n  year ={2026},\n  month =Nov \n}",
+  "citation": "van Gaal, S., Beerendonk, L., Zhang, H., Donner, T. H., & de Gee, J. W. (2026). A systematic survey reveals a noradrenaline-centric bias in the pupil-linked arousal literature.",
+  "year_group": "Submitted or on Rxiv",
   "topics": [
     "Cognitive Neuroscience",
     "Pupillometry"
-  ]
+  ],
+  "bibtex": "@article{van_Gaal_2026,\n  title ={Noradrenaline-centric bias in the pupil-linked arousal literature},\n  url ={http://dx.doi.org/10.31234/osf.io/4ewmf_v3},\n  DOI ={10.31234/osf.io/4ewmf_v3},\n  publisher ={Center for Open Science},\n  author ={van Gaal, Simon and Beerendonk, Lola and Zhang, Haoyue and Donner, Tobias H. and de Gee, Jan Willem},\n  year ={2026},\n  month =Nov \n}"
 }
